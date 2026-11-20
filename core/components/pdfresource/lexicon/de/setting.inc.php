@@ -27,7 +27,7 @@ $_lang['setting_pdfresource.defaultFontSize_desc'] = 'Standard-Schriftgröße de
 $_lang['setting_pdfresource.footerTpl'] = 'PDF-Fußzeilen-Chunk';
 $_lang['setting_pdfresource.footerTpl_desc'] = 'Template-Chunk für die HTML-Fußzeile auf jeder PDF-Seite. Sie könnten die @FILE-Bindung verwenden, um den Chunk aus einer Datei abzurufen. Die mPDF-Platzhalter {PAGENO} und {nbpg} können im Chunk verwendet werden.';
 $_lang['setting_pdfresource.format'] = 'PDF-Seitengröße';
-$_lang['setting_pdfresource.format_desc'] = 'Wenn Sie die Ausrichtung einer "benannten" PDF-Seitengröße ändern möchten, müssen Sie -L an den String für die PDF-Seitengröße anhängen (z. B. A4-L).';
+$_lang['setting_pdfresource.format_desc'] = 'Wenn Sie die Ausrichtung einer "benannten" PDF-Seitengröße ändern möchten, müssen Sie -L an den String für die PDF-Seitengröße anhängen (z. B. A4-L).';
 $_lang['setting_pdfresource.generateOnPrerender'] = 'PDF beim Prerender erzeugen';
 $_lang['setting_pdfresource.generateOnPrerender_desc'] = 'Nicht vorhandene PDF-Dateien zusätzlich beim OnWebPagePrerender-Ereignis erzeugen.';
 $_lang['setting_pdfresource.headerTpl'] = 'PDF-Kopfzeilen-Chunk';
@@ -49,7 +49,7 @@ $_lang['setting_pdfresource.mode_desc'] = 'Siehe <a href="https://mpdf.github.io
 $_lang['setting_pdfresource.mPDFMethods'] = 'mPDF-Methoden';
 $_lang['setting_pdfresource.mPDFMethods_desc'] = 'JSON-kodiertes Array von aufrufbaren mPDF-Methodennamen.';
 $_lang['setting_pdfresource.orientation'] = 'PDF-Ausrichtung';
-$_lang['setting_pdfresource.orientation_desc'] = 'Wenn Sie die Ausrichtung einer "benannten" PDF-Seitengröße ändern möchten, müssen Sie -L an den String für die PDF-Seitengröße anhängen (z. B. A4-L).';
+$_lang['setting_pdfresource.orientation_desc'] = 'Wenn Sie die Ausrichtung einer "benannten" PDF-Seitengröße ändern möchten, müssen Sie -L an den String für die PDF-Seitengröße anhängen (z. B. A4-L).';
 $_lang['setting_pdfresource.ownerPassword'] = 'PDF-Besitzer-Passwort';
 $_lang['setting_pdfresource.ownerPassword_desc'] = 'Passwort für den vollen Zugriff und die Berechtigungen auf das erzeugte PDF.';
 $_lang['setting_pdfresource.pdfTpl'] = 'PDF-Inhalt-Chunk';
